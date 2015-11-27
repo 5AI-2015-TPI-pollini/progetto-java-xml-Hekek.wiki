@@ -10,4 +10,4 @@ CHiN CHiN give you many information such as tempreture , wind , humidity and pre
 ## CHiN CHiN Interface : 
 the app have a field where you write the input , and a button to confirm , and voila , you get all the information you need to rule the world with the help of our praised dark lord CHiN CHiN , you can update the adress how many times you want .
 
-### -------------------->THE APP STILL UNDER DEVELOPMENT <----------------
+### -------------------->THE APP STILL UNDER DEVELOPMENT 
